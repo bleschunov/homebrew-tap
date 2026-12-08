@@ -3,7 +3,6 @@ class WhisperTranscribe < Formula
   homepage "https://github.com/bleschunov/whisper-transcribe"
   url "https://github.com/bleschunov/whisper-transcribe/archive/refs/tags/v0.1.0.tar.gz"
   sha256 "ad73c8b61a7d240f75a03e97b78e4840613bf0cefdda665df23feaf47067560a"
-  license "MIT"
 
   depends_on "ffmpeg"
   depends_on "uv"
